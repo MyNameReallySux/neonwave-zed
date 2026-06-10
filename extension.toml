@@ -1,0 +1,7 @@
+id = "neonwave"
+name = "Neonwave"
+version = "0.1.0"
+schema_version = 1
+authors = ["Chris Coppola <coding+github@chriscoppola.me>"]
+description = "A synthwave neon theme for Zed — near-black violet dark mode and a warm off-white light mode, with neon-pink/cyan/green syntax. Derived from the Neonwave design system."
+repository = "https://github.com/MyNameReallySux/neonwave-zed"

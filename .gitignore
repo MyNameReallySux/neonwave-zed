@@ -1,0 +1,7 @@
+# Zed dev-extension build artifacts
+/grammars/
+*.wasm
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
